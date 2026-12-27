@@ -6,7 +6,7 @@ def bucket_sort(array):
     buckets = [[] for _ in range(n)]
     
     for x in array:
-        idx = min(int(n * x), n - 1)
+        idx = min(int(n * x), n - 1) # assumes 0 <= x < 1
         buckets[idx].append(x)
         
     for b in buckets:
